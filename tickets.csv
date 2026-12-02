@@ -1,0 +1,7 @@
+id,title,status,priority,requester,created,summary
+INC-1042,VPN drops when roaming between access points,Open,High,amina.k@company.example,2026-11-20,User loses VPN every time the laptop switches Wi-Fi access point; re-authentication with MFA is required each time.
+INC-1043,Printer offline in meeting room 2,Resolved,Low,jonas.p@company.example,2026-11-19,Printer showed offline in the queue; fixed by clearing a stuck job and power-cycling the printer.
+INC-1044,Password reset loop on the HR portal,In Progress,Medium,sara.m@company.example,2026-11-21,Reset link expires immediately after it is sent; suspected clock skew on the mail relay.
+INC-1045,New starter laptop not in Intune,Open,Urgent,hr-ops@company.example,2026-11-23,Device enrolled but no policies applied; user starts Monday and needs Outlook and VPN on day one.
+INC-1046,Teams crashes on screen share,Open,Medium,liam.d@company.example,2026-11-22,Teams closes when sharing a second monitor; happens on Windows 11 24H2 only.
+INC-1047,Warehouse Wi-Fi dead zone near dock 3,In Progress,High,ops-lead@company.example,2026-11-18,Handheld scanners lose connection at dock 3; likely a coverage gap after the racking was moved.
